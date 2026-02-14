@@ -1,0 +1,221 @@
+
+--[[
+ABOUT RANKS |-
+RANK
+| DEFAULT NAME
+| COMMANDS | EXTRA DETAI
+5
+| Owner
+| ALL
+Is automtic
+| HeadAdmin
+3
+| Admin
+| 1,2,3
+2
+| Mod
+| 1,2
+1
+| VIP
+1
+| 1,2,3,4
+I Can only us I Can only us
+Θ
+| NonAdmin
+| 0
+The default
+- SETUP RANKS |
+RANK, RANK NAMES & SPECIFIC USERS
+Ranks
+{
+{5, "Owner",
+{4, "HeadAdmin",
+{3, "Admin",
+};
+{2, "Mod",
+{1, "VIP",
+{0, "Admin",
+0}
+0}
+GAMEPASSES
+Gamepasses = {
+--
+REMOVE THESE BEFORE RELEASING YOUR GAME These are test gamepasses to show how rank [1039997021] = "VIP";
+[1039509747] = "Mod";
+};
+-- ASSETS
+Assets = { [0] = "VIP";
+};
+--
+GROUPS
+Groups [0]
+=
+{
+[254]
+=
+"Admin";
+[1] = "VIP";
+};
+};
+FRIENDS
+Friends "Admin";
+-- VIP SERVER OWNER VipServerOwner = "Admin";
+FREE ADMIN FreeAdmin = "Admin";
+Banned
+=
+-- BANLAND
+{"",0};
+The character inbetween command arguments (e.g. setting it to '/' would change '; jump me' to '; jump/me'). The character inbetween batch commands (e.g. setting it to 'I' would change; jump me ;fire me ; smoke me The character used to split up qualifiers (e.g. jump player1, player2, player3)
+- SYSTEM SETTINGS |
+Prefix Splitkey
+The character you use before every command (e.g. ;jump me').
+BatchKey
+QualifierBatchKey
+AppFont
+AppTheme
+AppThemes
+{
+{"Blurple", {"Red", {"Orange", {"Green"
+Enum. Font.SourceSans; -- You can also do "rbxasset: Color3. from RGB(94, 86, 213), Color3. fromRGB (199, 80, 82), Color3. from RGB (152, 114, 69), Color3. fromRGB(73, 148, 104), Color3. from RGB(91, 122, 189), {"Pink", Color3. fromRGB(172, 121, 167), Color3.fromRGB(35, 39, 47),
+{"Blue"
+{"Black",
+};
+to ';
+ShowOnlyUsableAndBuyableCommands
+DisableBoosterBundles
+RankRequiredToViewCommands Icon
+RankRequiredToViewDashboardIcon
+= 2865227271;
+NoticeSoundId
+=
+= true; false;
+= 0; = 1;
+Only display commands equal to or below the user's rank on the Commands page OR commands from Ranks This disables the Booster bundles. Please keep enabled to support the development of HD Admin. Minimum rank to view the icon which opens the Commands-Only page. This is hidden if the user can vi Minimum rank to view the icon which opens the Dashboard
+The SoundId for notices.
+NoticeVolume NoticePitch ErrorSoundId ErrorVolume ErrorPitch AlertSoundId AlertVolume
+= 0.1;
+=
+1;
+= 2865228021;
+= 0.1;
+= 1;
+= 9161622880;
+= 0.5;
+AlertPitch
+= 1;
+WelcomeBadgeId
+= 0;
+CommandDebounce
+= true;
+SaveRank
+LoopCommands
+= true; = 3;
+Colors {
+"Red",
+"Orange" "Yellow"
+"Green"
+"DarkGreen"
+{"b
+"Blue",
+"db'
+"DarkBlue",
+"Purple",
+'pk
+"Pink",
+"Black",
+Cmdbar
+Cmdbar2
+ViewBanland
+"White",
+RankRequiredToViewPage
+["Commands"]
+= 1;
+3; 3:
+{
+The Volume for notices.
+The Pitch/PlaybackSpeed for notices. The SoundId for error notifications.
+The Volume for error notifications.
+The Pitch/PlaybackSpeed for error notifications. The SoundId for alerts.
+The Volume for alerts.
+The Pitch/PlaybackSpeed for alerts.
+--Award new players a badge, such as 'Welcome to the game!'. Set to 0 for no badge.
+-- Wait until the command effect is over to use again. Helps to limit abuse & lag. Set to 'false' to disable. Saves a player's rank in the server they received it. (e.g. ;rank plrName rank). Use '; permRank plrName rank' t The minimum rank required to use LoopCommands.
+--The colours for ChatColors and command arguments. Format: {"ShortName", "FullName", Color3Value}; Color3. from RGB(255, 0, 0)
+Color3. from RGB(250, 100, 0) Color3. from RGB(255, 255, 0) Color3. fromRGB(0, 255, 0) Color3. from RGB(0, 125, 0) Color3. from RGB(0, 255, 255) Color3. fromRGB(0, 50, 255) Color3. from RGB (150, 0, 255) Color3. fromRGB(255, 85, 185) Color3. fromRGB(0, 0, 0) Color3. from RGB(255, 255, 255)
+The minimum rank required to use the Cmdbar. The minimum rank required to use the Cmdbar2.
+- The minimum rank required to view the banland. II The pages on the main menu ||
+--
+0;
+["Moderation"]
+3;
+["Revenue"]
+= 3;
+["Settings"]
+= 1;
+};
+WelcomeRankNotice
+ChartsNotice
+WarnIncorrectPrefix
+=
+= true; = true; = true; false;
+DisableAllNotices
+HideWarningsIfBelowRank = 1;
+ScaleLimit
+IgnoreScaleLimit
+CommandLimits
+= 3;
+= 3;
+{
+["fly"] = { Limit IgnoreLimit
+fly2"]
+Limit
+= {
+=
+10000; 3;
+= 10000;
+--
+The 'You're a [rankName]' notice that appears when you join the game. Set to false to disable. The 'enable HttpService to be added to the HD Admin Charts' notice sent to the owner of the game Warn the user if using the wrong prefix "Invalid prefix! Try using [correctPrefix] [commandName] inste Set to true to disable all HD Admin notices.
+Hide core notices such as 'CommandName is not a valid command!' and 'You do not have permission to use
+-- The maximum size players with a rank lower than 'IgnoreScaleLimit' can scale theirself. For example, pl Any ranks equal or above this value will ignore 'ScaleLimit'
+Enables you to set limits for commands which have a number argument. Ranks equal to or higher than 'Ign
+﻿
+};
+["noclip"] = { Limit IgnoreLimit
+["noclip2"] = { Limit IgnoreLimit
+["speed"] = { Limit
+IgnoreLimit
+["jumpPower"]
+Limit
+IgnoreLimit
+= 10000;
+3;
+= 10000;
+= 3;
+= 10000; 3;
+= {
+= 10000; = 3;
+VIPServerCommandBlacklist
+GearBlacklist
+IgnoreGearBlacklist
+{"permRank", "permBan", "globalAnnouncement" }; -- Commands players are probihited from using in VIP Servers. {67798397}; The IDs of gear items to block when using the gear command.
+4;
+= "V1.0";
+= "V1.0";
+= {
+The minimum rank required to ignore the gear blacklist.
+Data about the player (i.e. permRanks, custom settings, etc). Changing the Version name will reset all Data about the game (i.e. the banland, universal message system, etc). Changing the Version name will
+-- Modify core notices. You can find a table of all CoreNotices under [MainModule> Client > SharedModules
+PlayerDataStoreVersion
+SystemDataStoreVersion
+CoreNotices
+--NoticeName = NoticeDetails;
+};
+AutoSaveMap
+= false;
+SetCommandRankByName
+I MODIFY COMMANDS |- {
+--["jump"] = "VIP";
+};
+};
+--
+Should the whole game be backed up automatically on start? If false, you'll have to call :SaveMap() fi
